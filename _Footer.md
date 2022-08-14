@@ -1,1 +1,1 @@
-Developed by [[Group 8|Contributors]] for the **GAM30002** course, Swinburne University of Technology.
+Developed by [[Group|Contributors]] for the **GAM20003** course, Swinburne University of Technology.
