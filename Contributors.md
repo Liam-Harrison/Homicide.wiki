@@ -1,21 +1,7 @@
-Celeritas was Developed by Group 8 for the Swinburne University of Technologies **GAM30002** course.
+# Celeritas 
 
-```
-Game Design, Narrative: Ebony March
+was Developed for the Swinburne University of Technologies **GAM20003** course.
 
-Producer, Mechanics Designer: Liam Moore
+***
 
-Lead Programmer: Liam Harrison
-
-Lead Artist: Lachlan Becirovic
-
-Programmer, Artist: Sarah van den Bovenkamp
-
-Programmer, Minion: T Russell
-
-Composer: Judd Harley
-
-VOLUNTEER artist: Monique
-
-Programmer: Anthony Tran
-```
+Lead Programmer & Game Developer: [Liam Harrison](https://liam-harrison.github.io/)
